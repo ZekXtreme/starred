@@ -396,7 +396,7 @@
 - [ybizeul/ybFeed](https://github.com/ybizeul/ybFeed) - Personal micro feed where you can post snippets of text or images and files.
 - [snypy/snypy-frontend](https://github.com/snypy/snypy-frontend) - Open source code snippet organizer for developers
 - [getwud/wud](https://github.com/getwud/wud) - Keep your containers up-to-date!
-- [flowershow/flowershow](https://github.com/flowershow/flowershow) - 💐 Publish markdown (and html) websites, docs, wikis and websites in seconds. Integrates with your AI.
+- [flowershow/flowershow](https://github.com/flowershow/flowershow) - 💐 Open source content publishing for the AI age. Turn your markdown, html, pdf, docx's into websites, docs, wikis and websites in seconds.
 - [oleeskild/obsidian-digital-garden](https://github.com/oleeskild/obsidian-digital-garden) - 
 - [elie222/inbox-zero](https://github.com/elie222/inbox-zero) - The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.
 - [chamanbravo/upstat](https://github.com/chamanbravo/upstat) - 🟢 a simple open-source, self-hosted status monitoring tool
